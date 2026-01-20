@@ -33,7 +33,7 @@ def better_srch(lst, target):
             print(f"{lst[mid]} found!")
             return lst[mid]
         elif lst[mid]>target:
-            j = mid-1
+            j = mid
             print(f"target {target} is less than {lst[mid]}: {lst[i:j]}")
         else:
             i = mid+1
